@@ -1,0 +1,162 @@
+/* Global resets */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+#app {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.screen {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+p {
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+button {
+  background: #007BFF;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 5px;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+input, select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.club-card {
+  width: 48%;
+  display: flex;
+  align-items: center;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.club-card:hover {
+  background: #f9f9f9;
+}
+
+.club-card.selected {
+  border-color: #007BFF;
+  background: #e6f0ff;
+}
+
+.club-card img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f9f9f9;
+}
+
+.navbar {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.navbar button {
+  flex: 1 1 150px;
+}
+
+.message {
+  margin-bottom: 20px;
+  background: #eaf7ff;
+  border: 1px solid #b3e5fc;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.save-slot {
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.save-slot h3 {
+  margin-bottom: 5px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* Simple responsive */
+@media (max-width: 600px) {
+  .club-card {
+    width: 100%;
+  }
+  .navbar button {
+    flex: 1 1 100%;
+  }
+}
